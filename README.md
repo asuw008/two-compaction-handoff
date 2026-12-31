@@ -1,5 +1,9 @@
 # two-compaction-handoff
 
+> **AI 生成与上传声明**
+>
+> 本仓库完全由 AI 生成并上传。skill、Host 插件、脚本、测试和全部文档均由 AI 编写，Git 提交、仓库创建与推送也由 AI 完成；用户提出需求、确认方向并授权发布。
+
 DeepSeek Harness（DSH）的任务交接 skill 与配套 Host 插件。
 
 任务执行期间，满足下面任一条件时，skill 会要求 Agent 提醒用户、停止原任务、生成交接简报，并通过插件在当前工作区新建会话继续任务：
