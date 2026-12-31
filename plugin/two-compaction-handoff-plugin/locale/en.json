@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Compaction & stage handoff",
+    "description": "Adds handoff_to_new_session for task handoffs. After the assistant warns the user and produces a full handoff brief, it creates a fresh session in the current workspace, sends the brief, pauses the old active goal, and ends the old turn. Compaction handoffs require 2 successful compactions and name the new session '<progress>｜<previous title>'. Stage-transition handoffs work below that threshold and require a fresh stage title chosen by the AI. Ordinary discussion is not handed off."
+  }
+}

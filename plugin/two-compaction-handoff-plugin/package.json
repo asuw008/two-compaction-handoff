@@ -1,0 +1,31 @@
+{
+  "name": "two-compaction-handoff-plugin",
+  "version": "0.1.3",
+  "private": true,
+  "description": "DSH Host bridge for two-compaction and stage-transition task handoffs: new session, named title, handoff brief, pause old goal, end old turn.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "tests"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  }
+}

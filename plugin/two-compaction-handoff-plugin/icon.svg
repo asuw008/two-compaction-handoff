@@ -1,0 +1,17 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tch-card-a" x1="4" y1="5.5" x2="20" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7BC6FF"/>
+      <stop offset="1" stop-color="#4B80E8"/>
+    </linearGradient>
+    <linearGradient id="tch-card-b" x1="16" y1="13" x2="32" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A4A8FF"/>
+      <stop offset="1" stop-color="#5C5CDF"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="6" width="16" height="16" rx="4" fill="url(#tch-card-a)"/>
+  <path d="M8 11.2h8M8 15h5" stroke="#F8FBFF" stroke-width="2" stroke-linecap="round"/>
+  <rect x="16" y="14" width="16" height="16" rx="4" fill="url(#tch-card-b)"/>
+  <path d="M24 19.5v6.6m-2.9-2.8 2.9 2.8 2.9-2.8" stroke="#F8FBFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+

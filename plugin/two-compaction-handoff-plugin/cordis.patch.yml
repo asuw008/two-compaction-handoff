@@ -1,0 +1,5 @@
+- insert:
+    - id: two-compaction-handoff-bridge
+      name: two-compaction-handoff-plugin
+      config: {}
+
